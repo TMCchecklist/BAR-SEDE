@@ -11,7 +11,7 @@ const DEFAULT_PRODUCTS=[
 {id:'premium',category:'Cerveja Premium',name:'Cerveja Premium',member:10,guest:12,stock:true},
 {id:'energy',category:'Energético',name:'Energético',member:10,guest:12,stock:true},
 {id:'dose',category:'Dose',name:'Dose',member:0,guest:4,stock:true},
-{id:'skewer',category:'Rango',name:'Espetinho',member:7.5,guest:7.5,stock:true},
+{id:'skewer',category:'Rango',name:'Espetinho',member:7,guest:7,stock:true},
 {id:'rachao',category:'Rango',name:'Rachão',member:null,guest:null,stock:false}
 ];
 function fresh(){return{view:'dashboard',products:DEFAULT_PRODUCTS,sessions:[],currentSessionId:null,commands:[],history:[],lastReminderDate:null}}
